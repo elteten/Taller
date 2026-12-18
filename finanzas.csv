@@ -8,3 +8,8 @@ ID,Fecha,Tipo,Descripción,Monto
 7,2025-11-08,Ingreso,Compra alambre 12 3mm,18000.0
 8,2025-11-13,Ingreso,Mariana Silvestrini adelantó por bandejas y porta rollos,30000.0
 9,2025-11-13,Egreso,Compra thinner 1Lt,5800.0
+10,2025-11-26,Ingreso,"Mariana Silvestrini entregó por bandejas, porta rollos y porta mate",50000.0
+11,2025-12-07,Ingreso,Mariana Silvestrini canceló pedidos,8500.0
+12,2025-12-11,Ingreso,Andrea Pederatti canceló pedido,43400.0
+13,2025-12-11,Ingreso,Claudia Vitrofusion canceló pedido,36000.0
+14,2025-12-20,Ingreso,Gaby Morelli canceló lampara spot gotas,17000.0

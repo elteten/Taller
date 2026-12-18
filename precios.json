@@ -1,0 +1,62 @@
+[
+    {
+        "nombre": "Chapa 18",
+        "tipo": "2x1 mts",
+        "fecha": "29/09/2026",
+        "precio": 68000.0
+    },
+    {
+        "nombre": "Planchuela 1/2 x 1/8",
+        "tipo": "Barra de 6 mts",
+        "fecha": "29/09/2026",
+        "precio": 12900.0
+    },
+    {
+        "nombre": "Metal despl 8x17 1mm",
+        "tipo": "60x250cm en rollo",
+        "fecha": "29/09/2026",
+        "precio": 77400.0
+    },
+    {
+        "nombre": "Hierro 6mm",
+        "tipo": "Liso 6 mts",
+        "fecha": "29/09/2026",
+        "precio": 6000.0
+    },
+    {
+        "nombre": "Alambre 4mm",
+        "tipo": "Negro por kg",
+        "fecha": "29/09/2026",
+        "precio": 6000.0
+    },
+    {
+        "nombre": "Alambre 3mm",
+        "tipo": "Negro por kg",
+        "fecha": "29/09/2026",
+        "precio": 6000.0
+    },
+    {
+        "nombre": "Hierro 8mm",
+        "tipo": "Liso 6 mts",
+        "fecha": "29/09/2026",
+        "precio": 8500.0
+    },
+    {
+        "nombre": "Hierro 10mm",
+        "tipo": "Liso 6 mts",
+        "fecha": "29/09/2026",
+        "precio": 11400.0
+    },
+    {
+        "nombre": "Planchuela 1 x 1/8",
+        "tipo": "Barra de 6 mts",
+        "fecha": "06/10/2026",
+        "precio": 14000.0
+    },
+    {
+        "nombre": "Planchuela 3/4 x 1/8",
+        "tipo": "Barra de 6 mts",
+        "fecha": "06/10/2026",
+        "precio": 11000.0
+    }
+]

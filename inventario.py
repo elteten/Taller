@@ -12,8 +12,8 @@ inventario = []
 nombre_archivo = "inventario.json"
 
 # Función para agregar materiales o artículos
-def agregar_producto(nombre, tipo, cantidad, precio):
-    producto = {'nombre': nombre, 'tipo': tipo, 'cantidad': cantidad, 'precio': float(precio)}
+def agregar_producto(nombre, tipo, fecha, precio):
+    producto = {'nombre': nombre, 'tipo': tipo, 'fecha': fecha, 'precio': float(precio)}
     inventario.append(producto)
 
 # Función para editar las entradas
@@ -27,17 +27,17 @@ def editar_entrada():
                 nuevo_tipo = str(nuevo_tipo)
             else:
                 nuevo_tipo = item['tipo']
-            nueva_cantidad = input("Ingrese la nueva cantidad (dejar en blanco para no cambiar): ")
-            if nueva_cantidad:
-                nueva_cantidad = float(nueva_cantidad)
+            nueva_fecha = input("Ingrese la nueva fecha (dejar en blanco para no cambiar): ")
+            if nueva_fecha:
+                nueva_fecha = float(nueva_fecha)
             else:
-                nueva_cantidad = item['cantidad']
+                nueva_fecha = item['fecha']
             nuevo_precio = input("Ingrese el nuevo precio (dejar en blanco para no cambiar): ")
             if nuevo_precio:
                 nuevo_precio = float(nuevo_precio)
             else:
                 nuevo_precio = item['precio']
-            inventario[i] = {'nombre': nuevo_nombre, 'tipo':nuevo_tipo, 'cantidad': nueva_cantidad, 'precio': nuevo_precio}
+            inventario[i] = {'nombre': nuevo_nombre, 'tipo':nuevo_tipo, 'fecha': nueva_fecha, 'precio': nuevo_precio}
             guardar_inventario(nombre_archivo)
             print(f"El material {nombre} ha sido editado exitosamente.")
             return
@@ -47,14 +47,14 @@ def editar_entrada():
 def ver_inventario():
     print("\nInventario:")
     print("-" * 70)
-    print("Nombre".center(20) + " Tipo".center(20) + " Cantidad".center(5) + "\t Precio".center(10))
+    print("Nombre".center(20) + " Tipo".center(20) + " Fecha".center(5) + "\t    Precio".center(10))
     print("-" * 70)
     for item in inventario:
         nombre = item['nombre']
         tipo = item['tipo']
-        cantidad = item['cantidad']
+        fecha = item['fecha']
         precio = item['precio']
-        print (nombre.ljust(20) + "|\t" + tipo.ljust(16) + "|" + f' {cantidad:^5}' + "\t  |" + f'\t$ {precio:<10}' + ' |')
+        print (nombre.ljust(20) + "|\t" + tipo.ljust(16) + "|" + f' {fecha:^5}' + "\t  |" + f'\t$ {precio:<10}' + ' |')
 
 # Función para eliminar un material o artículo por su nombre
 def eliminar_producto(nombre):
@@ -83,9 +83,9 @@ while True:
     if opcion == 'agregar':
         nombre = input("Ingrese el nombre del producto: ")
         tipo = input("Ingrese el tipo de producto: ")
-        cantidad = input("Ingrese la cantidad del producto: ")
+        fecha = input("Ingrese la fecha del producto: ")
         precio = input("Ingrese el precio; ")
-        agregar_producto(nombre, tipo, cantidad, precio)
+        agregar_producto(nombre, tipo, fecha, precio)
     elif opcion == 'editar':
         editar_entrada()
     elif opcion == 'ver':
